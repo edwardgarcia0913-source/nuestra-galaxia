@@ -1,0 +1,3 @@
+pip install -r requirements.txt
+python app.py        -> abre http://localhost:5000
+Fotos en static/fotos/, canción en static/musica/. Edita fecha, título, canción y mensajes en app.py.
